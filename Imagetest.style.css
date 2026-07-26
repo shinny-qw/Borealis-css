@@ -1,0 +1,63 @@
+/*======================================
+        CUSTOM DEN MENU IMAGES
+======================================*/
+
+/* Common Styling */
+a[href*="dynasty"] img,
+img[alt="Pack Dynasty"],
+a[href*="overview"] img,
+img[alt="Pack Overview"],
+a[href*="breeding"] img,
+img[alt="Breeding"],
+a[href*="pupsitting"] img,
+img[alt="Pupsitting"],
+a[href*="nesting"] img,
+img[alt="Nesting"],
+a[href*="socializing"] img,
+img[alt="Socializing"] {
+    object-fit: cover;
+    width: 100%;
+    height: 160px;
+}
+
+
+/* Pack Dynasty */
+a[href*="dynasty"] img,
+img[alt="Pack Dynasty"] {
+    content: url("https://raw.githubusercontent.com/shinny-qw/Borealis-css/main/f054ac63fa6786d795dd1d86492bf402.jpg") !important;
+}
+
+
+/* Pack Overview */
+a[href*="overview"] img,
+img[alt="Pack Overview"] {
+    content: url("https://raw.githubusercontent.com/shinny-qw/Borealis-css/main/f054ac63fa6786d795dd1d86492bf402.jpg") !important;
+}
+
+
+/* Breeding */
+a[href*="breeding"] img,
+img[alt="Breeding"] {
+    content: url("https://raw.githubusercontent.com/shinny-qw/Borealis-css/main/f054ac63fa6786d795dd1d86492bf402.jpg") !important;
+}
+
+
+/* Pupsitting */
+a[href*="pupsitting"] img,
+img[alt="Pupsitting"] {
+    content: url("https://raw.githubusercontent.com/shinny-qw/Borealis-css/main/f054ac63fa6786d795dd1d86492bf402.jpg") !important;
+}
+
+
+/* Nesting */
+a[href*="nesting"] img,
+img[alt="Nesting"] {
+    content: url("https://raw.githubusercontent.com/shinny-qw/Borealis-css/main/f054ac63fa6786d795dd1d86492bf402.jpg") !important;
+}
+
+
+/* Socializing */
+a[href*="socializing"] img,
+img[alt="Socializing"] {
+    content: url("https://raw.githubusercontent.com/shinny-qw/Borealis-css/main/f054ac63fa6786d795dd1d86492bf402.jpg") !important;
+}
