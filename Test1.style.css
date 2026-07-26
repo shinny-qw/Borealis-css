@@ -1,0 +1,212 @@
+/*======================================
+       AURORA BOREALIS THEME
+         Made by: Mayra #170501
+======================================*/
+
+/* BACKGROUND */
+
+body {
+    background:
+        linear-gradient(
+            rgba(0,35,45,.35),
+            rgba(0,60,50,.35)
+        ),
+        url("https://raw.githubusercontent.com/shinny-qw/Borealis-css/main/276635af7956be44b2c6aac73efca7f9.jpg")
+        center center / cover fixed no-repeat !important;
+
+    color: #e8ffff !important;
+}
+
+
+/* MAIN AREA */
+
+#main,
+.container,
+.container.main {
+    background: transparent !important;
+}
+
+
+/* BOXES */
+
+.card,
+.box,
+.table,
+.alert,
+.feature,
+.breadcrumb,
+.den-box,
+.user-box,
+.left,
+.right,
+.cave-grid {
+    background: rgba(5,25,30,.82) !important;
+
+    border: 1px solid rgba(80,255,220,.45) !important;
+
+    box-shadow:
+        0 0 15px rgba(0,255,200,.35) !important;
+}
+
+
+/* HEADERS */
+
+.card-header,
+th {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,220,190,.90),
+            rgba(0,90,100,.95)
+        ) !important;
+
+    color: white !important;
+
+    text-shadow:
+        0 0 8px #8ffff0;
+}
+
+
+/* TEXT */
+
+body,
+p,
+span,
+div,
+td,
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: #e8ffff !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    text-shadow:
+        0 0 10px #6ffff0;
+}
+
+
+/* LINKS */
+
+a {
+    color: #7fffe5 !important;
+}
+
+a:hover {
+    color: white !important;
+
+    text-shadow:
+        0 0 10px #80fff0;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    background: rgba(0,25,35,.92) !important;
+
+    border-bottom:
+        1px solid rgba(80,255,220,.45) !important;
+}
+
+.navbar a {
+    color: #d8ffff !important;
+}
+
+
+/* BUTTONS */
+
+.btn,
+button,
+input[type="submit"] {
+
+    background:
+        linear-gradient(
+            #00d9b5,
+            #006b70
+        ) !important;
+
+    border:
+        1px solid #8ffff0 !important;
+
+    color: white !important;
+
+    box-shadow:
+        0 0 12px rgba(0,255,210,.45);
+}
+
+.btn:hover,
+button:hover {
+
+    background: #72ffe0 !important;
+
+    color: #003038 !important;
+}
+
+
+/* INPUTS */
+
+input,
+textarea,
+select {
+
+    background: rgba(5,25,30,.90) !important;
+
+    border:
+        1px solid rgba(80,255,220,.45) !important;
+
+    color: white !important;
+}
+
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #001b22;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00d9b5;
+    border-radius: 20px;
+}
+
+
+/* CREDIT */
+
+html::before {
+
+    content: "❄ Made by: Mayra #170501 ❄";
+
+    position: fixed;
+
+    top: 10px;
+    right: 15px;
+
+    padding: 6px 12px;
+
+    background: rgba(0,25,35,.85);
+
+    border:
+        1px solid rgba(80,255,220,.45);
+
+    border-radius: 12px;
+
+    color: white;
+
+    font-size: 12px;
+
+    text-shadow:
+        0 0 8px #80fff0;
+
+    z-index: 9999;
+}
